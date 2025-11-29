@@ -1,0 +1,11 @@
+# Java
+*.class
+*.jar
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Misc
+.DS_Store
